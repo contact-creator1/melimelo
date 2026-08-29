@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr" style="background-color:#f6f3ea !important; color-scheme: light !important;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#f6f3ea">
+<title>Meli Melo — Restaurant, La Ravoire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#211f16;--olive:#5c7a3f;--olive-deep:#425c2c;--rust:#b06a2e;--cream:#f6f3ea;--cream-deep:#eae4cd;--white:#fffdf8;--line:rgba(33,31,22,0.13);}
+  *{margin:0;padding:0;box-sizing:border-box;forced-color-adjust:none;}
+  html{scroll-behavior:smooth;color-scheme:light;}
+  body{background-color:var(--cream) !important;color:var(--ink) !important;font-family:'Work Sans',sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;color-scheme:light;}
+  a{color:inherit;}
+  .eyebrow{font-weight:600;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--rust);white-space:nowrap;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:700;}
+  header.nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px solid var(--olive);}
+  .nav-inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0.85rem 1.5rem;gap:1rem;}
+  .brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.35rem;white-space:nowrap;}
+  .brand span{color:var(--olive);font-style:italic;}
+  nav.links{display:flex;gap:1.1rem;overflow-x:auto;scrollbar-width:none;}
+  nav.links::-webkit-scrollbar{display:none;}
+  nav.links a{font-weight:600;font-size:0.68rem;letter-spacing:0.05em;text-transform:uppercase;text-decoration:none;color:#5c5a48;white-space:nowrap;}
+  .call-btn{font-weight:700;font-size:0.72rem;letter-spacing:0.04em;text-transform:uppercase;background:var(--olive);color:var(--white);padding:0.55rem 0.9rem;text-decoration:none;white-space:nowrap;flex-shrink:0;}
+  .hero{background:var(--cream-deep);padding:4.5rem 1.5rem 4rem;text-align:center;}
+  .hero h1{font-size:clamp(2.4rem,6.5vw,4.2rem);line-height:1.1;}
+  .hero h1 i{color:var(--rust);font-style:italic;}
+  .hero p.sub{font-size:1.02rem;max-width:32rem;margin:1.2rem auto 0;color:#4a4738;}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:0.5rem 1.1rem;justify-content:center;margin-top:1.8rem;font-weight:600;font-size:0.78rem;color:#5c5a48;}
+  .hero .meta span.dot::before{content:"·";margin:0 0.55rem;color:var(--rust);}
+  .info-strip{max-width:1180px;margin:0 auto;background:var(--white);display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 16px 36px rgba(33,31,22,0.1);}
+  .info-strip .cell{padding:1.5rem 1.4rem;border-right:1px solid var(--line);}
+  .info-strip .cell:last-child{border-right:none;}
+  .info-strip .cell .eyebrow{display:block;margin-bottom:0.5rem;}
+  .info-strip .cell .val{font-weight:600;font-size:0.92rem;}
+  .info-strip .cell .val small{display:block;font-weight:400;color:#5c5a48;font-size:0.78rem;margin-top:0.15rem;}
+  section{max-width:1180px;margin:0 auto;padding:5rem 1.5rem;}
+  .section-head{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:2.4rem;padding-bottom:1.1rem;border-bottom:2px solid var(--ink);}
+  .section-head h2{font-size:clamp(2.1rem,4vw,3rem);}
+  .day-block{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--olive);padding:1.6rem 1.6rem;}
+  .day-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5px;background:var(--line);border:1px solid var(--line);}
+  .day-block h3{font-size:1.5rem;color:var(--olive-deep);margin-bottom:0.9rem;}
+  .day-block ul{list-style:none;}
+  .day-block li{padding:0.4rem 0;font-size:0.9rem;border-bottom:1px dotted var(--line);}
+  .day-block li:last-child{border-bottom:none;}
+  .day-block li span{display:block;font-size:0.78rem;color:#5c5a48;margin-top:0.1rem;}
+  .note{font-size:0.85rem;color:#5c5a48;margin-top:1.4rem;border-left:3px solid var(--rust);padding-left:0.9rem;}
+  footer{background:var(--cream-deep);color:#4a4738;padding:3.6rem 1.5rem 2.2rem;border-top:3px solid var(--olive);}
+  .foot-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.4rem;padding-bottom:2.2rem;border-bottom:1px solid var(--line);}
+  footer h3{color:var(--ink);font-size:1.9rem;margin-bottom:0.8rem;}
+  .foot-links a{display:block;text-decoration:none;font-size:0.9rem;padding:0.3rem 0;color:#4a4738;}
+  .bottom-line{max-width:1180px;margin:1.4rem auto 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;font-size:0.68rem;color:#8a8770;}
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+  @media (max-width:760px){.info-strip{grid-template-columns:1fr 1fr;}.info-strip .cell:nth-child(2){border-right:none;}.info-strip .cell{border-bottom:1px solid var(--line);}section{padding:3.4rem 1.2rem;}.foot-inner{grid-template-columns:1fr;}}
+  @media (prefers-reduced-motion: reduce){.reveal{transition:none;opacity:1;transform:none;}}
+</style>
+</head>
+<body style="background-color:#f6f3ea !important; color:#211f16 !important;">
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">Meli <span>Melo</span></div>
+    <nav class="links">
+      <a href="#lundi">Lundi</a>
+      <a href="#mardi">Mardi</a>
+      <a href="#mercredi">Mercredi</a>
+      <a href="#jeudi">Jeudi</a>
+    </nav>
+    <a class="call-btn" href="tel:0669127049">06 69 12 70 49</a>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="eyebrow">La Ravoire · Cuisine Créative & Généreuse</span>
+  <h1>Meli <i>Melo</i></h1>
+  <p class="sub">Un petit restaurant au menu qui change tous les jours selon l'inspiration du moment — une cuisine généreuse et pleine de créativité, dans une ambiance conviviale.</p>
+  <div class="meta"><span>5,0 · 21 avis</span><span class="dot">330 Rue Archimède</span></div>
+</section>
+
+<div class="info-strip reveal">
+  <div class="cell"><span class="eyebrow">Adresse</span><div class="val">330 Rue Archimède<br><small>73490 La Ravoire</small></div></div>
+  <div class="cell"><span class="eyebrow">Horaires</span><div class="val">Lundi–Vendredi<br><small>12h00–16h00</small></div></div>
+  <div class="cell"><span class="eyebrow">Concept</span><div class="val">Menu du jour<br><small>Option végétarienne</small></div></div>
+  <div class="cell"><span class="eyebrow">Avis</span><div class="val">5,0 / 5<br><small>21 avis Google</small></div></div>
+</div>
+
+<section id="lundi">
+  <div class="section-head reveal"><h2>Le Menu de la Semaine</h2><span class="eyebrow">Change chaque jour selon l'inspiration</span></div>
+
+  <div class="day-block reveal" style="margin-bottom:1.5px;">
+    <h3>Lundi</h3>
+    <ul>
+      <li>Samossas de Légumes</li>
+      <li>Roulé Aubergines, Brézain et Prosciutto</li>
+      <li>Agneau de 7h aux Artichauts, Légumes Verts & Pommes de Terre</li>
+    </ul>
+  </div>
+
+  <div class="day-block reveal" id="mardi" style="margin-bottom:1.5px;">
+    <h3>Mardi</h3>
+    <ul>
+      <li>Tartine Jaune d'Œuf Confit & Beurre de Consoude</li>
+      <li>Poulet Sauce Bière Blanche<span>Estragon, purée pdt, brocolis</span></li>
+    </ul>
+  </div>
+
+  <div class="day-block reveal" id="mercredi" style="margin-bottom:1.5px;">
+    <h3>Mercredi</h3>
+    <ul>
+      <li>Laab Kaï<span>Salade de poulet thaï</span></li>
+      <li>Spring Rolls Thaï (Vg)</li>
+      <li>Moo-Hong & Riz Thaï<span>Mijoté de porc aux épices</span></li>
+    </ul>
+  </div>
+
+  <div class="day-block reveal" id="jeudi" style="margin-bottom:1.5px;">
+    <h3>Jeudi</h3>
+    <ul>
+      <li>Artichauts Panés<span>Sauce parmesan, roquette</span></li>
+      <li>Orzotto Tomate<span>Mozzarella di buffala</span></li>
+    </ul>
+  </div>
+
+  <div class="day-block reveal">
+    <h3>Vendredi — On Fait avec les Restes !</h3>
+    <ul>
+      <li>Shrimp Toasts et Salade Thaï</li>
+    </ul>
+  </div>
+
+  <p class="note">Desserts du moment : Financier Lemon Curd, Purplies, Panna Cotta Fraise — et bien d'autres selon l'inspiration du jour.</p>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <div><h3>Meli Melo</h3><p>Restaurant au menu qui change chaque jour à La Ravoire, 330 Rue Archimède.</p></div>
+    <div class="foot-links"><span class="eyebrow">Explorer</span><a href="#lundi">Lundi</a><a href="#mercredi">Mercredi</a><a href="#jeudi">Jeudi</a></div>
+    <div class="foot-links"><span class="eyebrow">Contact</span><a href="tel:0669127049">06 69 12 70 49</a><a href="https://www.google.com/maps/search/?api=1&query=330+Rue+Archim%C3%A8de+73490+La+Ravoire" target="_blank" rel="noopener">Itinéraire</a></div>
+  </div>
+  <div class="bottom-line"><span>Meli Melo — Restaurant, La Ravoire</span><span>Menu qui change chaque jour</span></div>
+</footer>
+<script>const obs=new IntersectionObserver((e)=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('in');});},{threshold:0.1});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));</script>
+</body>
+</html>
